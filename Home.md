@@ -12,4 +12,6 @@ Lynx Proxy 是一个开发的社区模式，希望更多的人产于学习。
 
 下面我们来一步步了解如何使用lynx proxy
 
+目前这个项目由我一个人开发，所以多有不足还请体谅，也欢迎大家出谋划策或者共同贡献
+
 [Lynx Proxy使用手册](https://github.com/suxin2017/lynx-server/wiki/Lynx-%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
